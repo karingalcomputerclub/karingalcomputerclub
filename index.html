@@ -64,10 +64,10 @@ section{margin-bottom:46px}
 .brand small{display:block;font-size:.72rem;letter-spacing:1.6px;text-transform:uppercase;color:var(--faint);line-height:1.1}
 .brand b{font-family:"Playfair Display",Georgia,serif;font-size:1.45rem;font-weight:700;color:var(--accent2);line-height:1.15}
 nav.nav{display:flex;gap:2px;flex:1;justify-content:center;min-width:0;overflow:hidden}
-.nav a,.nav button{display:flex;align-items:center;gap:7px;padding:8px 12px;border-radius:10px;color:var(--muted);font:500 .93rem Inter,system-ui,sans-serif;white-space:nowrap;background:none;border:0;cursor:pointer}
+.nav a,.nav button{display:flex;align-items:center;gap:6px;padding:6px 11px;border-radius:10px;color:var(--muted);font:500 .93rem Inter,system-ui,sans-serif;white-space:nowrap;background:none;border:0;cursor:pointer}
 .nav a:hover,.nav button:hover{color:var(--text);background:rgba(255,255,255,.05)}
 .nav .i{width:15px;height:15px}
-.pill{display:flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);font-size:.86rem;white-space:nowrap;color:var(--text);cursor:pointer}
+.pill{display:flex;align-items:center;gap:7px;padding:5px 12px;border-radius:999px;border:1px solid var(--line2);background:var(--panel);font-size:.86rem;white-space:nowrap;color:var(--text);cursor:pointer}
 .pill .sub{color:var(--faint)}
 .dot{width:10px;height:10px;border-radius:50%;flex:none;background:var(--faint)}
 .st-open .dot{background:var(--green);box-shadow:0 0 12px var(--green);animation:breathe 2.6s ease-in-out infinite}
@@ -81,14 +81,15 @@ nav.nav{display:flex;gap:2px;flex:1;justify-content:center;min-width:0;overflow:
 .card h3{display:flex;align-items:center;gap:9px}.card h3 .i{color:var(--accent)}
 .grid2,.grid3{display:grid;gap:22px}
 .grid2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 19px;border-radius:12px;border:1px solid var(--line2);
-  background:var(--panel2);color:var(--text);font:500 .96rem Inter,system-ui,sans-serif;cursor:pointer;transition:.18s;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:6px 13px;border-radius:8px;border:1px solid var(--line2);
+  background:var(--panel2);color:var(--text);font:500 .86rem/1.4 Inter,system-ui,sans-serif;cursor:pointer;transition:.18s;white-space:nowrap}
+.btn .i{width:14px;height:14px}
 .btn:hover{border-color:var(--accent);color:var(--text);transform:translateY(-1px)}
-.btn.primary{background:linear-gradient(180deg,var(--accent2),var(--accent));color:var(--ink);border-color:transparent;font-weight:600;box-shadow:0 6px 20px var(--glow)}
+.btn.primary{background:linear-gradient(180deg,var(--accent2),var(--accent));color:var(--ink);border-color:transparent;font-weight:600;box-shadow:0 3px 10px var(--glow)}
 .btn.primary:hover{color:var(--ink);filter:brightness(1.06)}
 .btn.ghost{background:transparent}
-.btn.small{padding:7px 13px;font-size:.88rem}
-.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn.small{padding:4px 10px;font-size:.8rem}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap}
 .section-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
 .section-head h2{display:flex;align-items:center;gap:10px;margin:0}.section-head h2 .i{color:var(--accent)}
 .section-head .tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -100,7 +101,7 @@ nav.nav{display:flex;gap:2px;flex:1;justify-content:center;min-width:0;overflow:
 .hero-text::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 70%)}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
 .lead{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;font-size:1.25rem;color:var(--accent2)}
-.hero .btn-row{margin-top:auto;padding-top:14px}
+.hero .btn-row{margin-top:auto;padding-top:14px;flex-wrap:nowrap}
 .status{display:flex;flex-direction:column;gap:16px}
 .st-head{display:flex;gap:18px;align-items:center}
 .st-light{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.25);border:1px solid var(--line2);flex:none}
@@ -197,7 +198,7 @@ footer{border-top:1px solid var(--line);background:rgba(0,0,0,.18);padding:24px 
 @media (max-width:1500px){.cities{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:1280px){.nav a span,.nav button span{display:none}}
 @media (max-width:980px){.hero,.grid2,.clock-row,.about-grid{grid-template-columns:1fr}.grid3,.join-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.grid3,.join-grid,.cities,.st-lines,.modal-cols,.help-grid{grid-template-columns:1fr}h1{font-size:2.1rem}.top-in{flex-wrap:wrap;padding:10px 0}.pill .sub{display:none}}
+@media (max-width:640px){.hero .btn-row{flex-wrap:wrap}.grid3,.join-grid,.cities,.st-lines,.modal-cols,.help-grid{grid-template-columns:1fr}h1{font-size:2.1rem}.top-in{flex-wrap:wrap;padding:10px 0}.pill .sub{display:none}}
 </style>
 </head>
 <body>
@@ -371,7 +372,7 @@ footer{border-top:1px solid var(--line);background:rgba(0,0,0,.18);padding:24px 
  *  SETTINGS - change these if anything moves.
  * ===================================================================== */
 var CONFIG = {
-  version:   '1.0.0',
+  version:   '1.0.1',
   lounge:    'https://joneskserver.asuscomm.com/kcc-lounge/',   // the Lounge on JonesHost (must be https)
   jonesware: 'https://joneskserver.asuscomm.com/jonesware-forum/',
   facebook:  'https://www.facebook.com/groups/karingalcomputerclub',
